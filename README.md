@@ -17,11 +17,11 @@ Here are some ideas to get you started:
 
 # 👋 Hola, soy Wilson
 
-Soy estudiante y desarrollador en formación, apasionado por crear proyectos tecnológicos accesibles y creativos.  
+Soy desarrollador en formación, apasionado por crear proyectos tecnológicos accesibles y creativos.  
 Me interesa el desarrollo de videojuegos, aplicaciones móviles y sistemas web seguros y escalables.
 
 ## 🚀 Objetivos
-- Crear juegos 2D con Unity y pixel art modular
+- Crear juegos 2D/3D con Unity y pixel art modular
 - Desarrollar aplicaciones web con PHP, PDO y MySQL
 - Diseñar interfaces limpias y responsivas con HTML, CSS y Bootstrap
 - Aprender y aplicar buenas prácticas en C#, Java, Kotlin y VB.NET
@@ -51,5 +51,6 @@ Me interesa el desarrollo de videojuegos, aplicaciones móviles y sistemas web s
 - `bootstrap-forms`: Formularios centrados y responsivos para proyectos web  
 
 ## 📫 Contacto
+- Telefono: +51997290561
 - Correo: lccwilson1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/wilson-l-c-501545375?utm_source=share_via&utm_content=profile&utm_medium=member_android
